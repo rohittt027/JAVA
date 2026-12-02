@@ -25,22 +25,22 @@
 
 // --------------------------------------------------------------------------------------------------------
 
-import java.util.Scanner;
+// import java.util.Scanner;
 
-public class SyntaxParameters {
-    public static void CalculateSum(int a, int b) { //prameters or formal parameters
-        int sum = a + b;
-        System.out.println("sum is :" + sum);
-    }
+// public class SyntaxParameters {
+//     public static void CalculateSum(int a, int b) { //prameters or formal parameters
+//         int sum = a + b;
+//         System.out.println("sum is :" + sum);
+//     }
 
-    public static void main(String[] args) { 
-        Scanner sc = new Scanner(System.in);
-        System.out.print("enter a value :");
-        int a = sc.nextInt();
-        System.out.print("enter b value :");
-        int b = sc.nextInt();
-        CalculateSum(a, b); //arguments or actual parameters
-        sc.close();
+//     public static void main(String[] args) { 
+//         Scanner sc = new Scanner(System.in);
+//         System.out.print("enter a value :");
+//         int a = sc.nextInt();
+//         System.out.print("enter b value :");
+//         int b = sc.nextInt();
+//         CalculateSum(a, b); //arguments or actual parameters
+//         sc.close();
 
-    }
-}
+//     }
+// }
