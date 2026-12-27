@@ -1,5 +1,4 @@
 public class BinaryToDecimal {
-
     public static void binToDec(int binNum) {
         int myNum = binNum;
         int pow = 0;
@@ -12,10 +11,10 @@ public class BinaryToDecimal {
             binNum = binNum / 10;
         }
 
-        System.out.println("decimal of" + myNum + "=" + decNum);
+        System.out.println("decimal of " + myNum + " = " + decNum);
     }
 
     public static void main(String[] args) {
-        binToDec(111);
+        binToDec(1010);
     }
 }
