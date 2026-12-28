@@ -15,6 +15,6 @@ public class BinaryToDecimal {
     }
 
     public static void main(String[] args) {
-        binToDec(1010);
+        binToDec(1111);
     }
 }
